@@ -22,7 +22,7 @@ func NewTwitchClient(am *AuthenticationManager) *Client {
 type streamResp struct {
 	Data []struct {
 		ID        string `json:"id"`
-		UserName  string `json:"user_name"`
+		UserName  string `json:"user_login"`
 		Title     string `json:"title"`
 		GameName  string `json:"game_name"`
 		StartedAt string `json:"started_at"`
